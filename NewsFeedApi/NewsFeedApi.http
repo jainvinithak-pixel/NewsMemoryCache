@@ -1,0 +1,6 @@
+@NewsFeedApi_HostAddress = http://localhost:5125
+
+GET {{NewsFeedApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
